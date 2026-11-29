@@ -1,0 +1,13 @@
+Ship Spares Maintenance Guide (2026)
+
+1. Inspection Intervals
+Main engine fuel injectors (SP-1001) must be inspected every 4000 running hours. Auxiliary engine piston rings (SP-1002) require inspection every 8000 hours. Ballast pump impellers (SP-2001) should be checked every 6000 hours for cavitation damage. Seawater strainer elements (SP-2002) must be cleaned monthly and replaced annually.
+
+2. Storage Requirements
+Hydraulic hoses (SP-4001) must be stored indoors away from direct sunlight at temperatures between 5 and 35 degrees Celsius. Wire ropes (SP-4002) should be stored on racks with periodic lubrication every 6 months. Electronic components such as radar magnetrons (SP-3001) require humidity-controlled storage below 60% relative humidity.
+
+3. Replacement Criteria
+Replace air compressor filters (SP-6001) when differential pressure exceeds 0.5 bar or every 2000 hours, whichever is earlier. Fuel oil purifier bowls (SP-6002) must be replaced after 3 years of service or 15000 operating hours. Fire detection panels (SP-5001) require functional testing every 6 months and full replacement every 10 years.
+
+4. Safety Precautions
+Lifeboat davit brake pads (SP-5002) must be replaced when thickness falls below 5mm. GPS antenna assemblies (SP-3002) should be inspected for corrosion every 12 months. All replacement work must be logged in the Planned Maintenance System with part numbers recorded.

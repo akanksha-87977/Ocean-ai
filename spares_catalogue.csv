@@ -1,0 +1,13 @@
+part_number,description,unit_price_inr,stock_qty,supplier,lead_time_days
+SP-1001,Main engine fuel injector,48500,12,MarineParts Ltd,14
+SP-1002,Auxiliary engine piston ring set,9200,45,MarineParts Ltd,10
+SP-2001,Ballast pump impeller,15750,8,OceanFlow Inc,21
+SP-2002,Seawater strainer element,3400,120,OceanFlow Inc,7
+SP-3001,Navigation radar magnetron,68900,3,NavTech Systems,30
+SP-3002,GPS antenna assembly,12400,25,NavTech Systems,12
+SP-4001,Hydraulic hose 3/4 inch 5m,6800,60,HydroSeal Co,9
+SP-4002,Deck crane wire rope 12mm,21500,15,HydroSeal Co,18
+SP-5001,Fire detection panel,45200,6,SafeShip Ltd,25
+SP-5002,Lifeboat davit brake pad,8900,30,SafeShip Ltd,11
+SP-6001,Air compressor filter,2100,200,PureAir Filters,5
+SP-6002,Fuel oil purifier bowl,33750,4,PureAir Filters,28
